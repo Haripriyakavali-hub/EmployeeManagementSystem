@@ -1,0 +1,55 @@
+# Maven and Java build output
+target/
+*.class
+dependency-reduced-pom.xml
+pom.xml.versionsBackup
+release.properties
+
+# Eclipse, Spring Tools, IntelliJ IDEA and NetBeans
+.classpath
+.project
+.settings/
+.factorypath
+.apt_generated/
+.apt_generated_tests/
+.springBeans
+.sts4-cache/
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+nbproject/private/
+nbbuild/
+nbdist/
+.nb-gradle/
+
+# Local environment and private configuration
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+application-local.properties
+application-local.yml
+application-local.yaml
+*.jks
+*.p12
+*.pfx
+*.key
+
+# Logs, JVM crash reports and temporary files
+logs/
+*.log
+*.log.*
+hs_err_pid*
+replay_pid*
+*.hprof
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
